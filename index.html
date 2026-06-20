@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Elektronik</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>TOKO ELEKTRONIK by Dela</h2>
+    </nav>
+
+    <header>
+        <h1>Selamat Datang di Toko Elektronik by Dela</h1>
+        <p>Pelanggan Senang Kami Tenang</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+
+            <h2>Form Transaksi</h2>
+
+            <label>Nama Pelanggan</label>
+            <input type="text" id="nama">
+
+            <label>Nama Produk</label>
+            <input type="text" id="produk">
+
+            <label>Harga Produk</label>
+            <input type="number" id="harga">
+
+            <label>Jumlah Pembelian</label>
+            <input type="number" id="jumlah">
+
+            <div class="button-group">
+                <button type="button" class="btn-hitung" onclick="hitungTotal()">
+                    Hitung
+                </button>
+
+                <button type="button" class="btn-reset" onclick="resetForm()">
+                    Reset
+                </button>
+            </div>
+
+            <div class="hasil" id="hasil">
+                <h3>Hasil Perhitungan</h3>
+
+                <p>
+                    <b>Nama Pelanggan :</b>
+                    <span id="sNama"></span>
+                </p>
+
+                <p>
+                    <b>Nama Produk :</b>
+                    <span id="sProduk"></span>
+                </p>
+
+                <p>
+                    <b>Total Belanja :</b>
+                    Rp <span id="sBelanja"></span>
+                </p>
+
+                <p>
+                    <b>Potongan :</b>
+                    Rp <span id="sPotongan"></span>
+                </p>
+
+                <p class="total">
+                    <b>Total Bayar :</b>
+                    Rp <span id="sTotal"></span>
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
